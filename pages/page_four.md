@@ -33,6 +33,5 @@ p {
 
 
 ## References: 
--[ https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud](https://www.nationalbanken.dk/da/om-os/falske-annoncer-i-omloeb)
 - https://www.tjekdet.dk/fup-og-spam/direktoer-nationalbanken-traeder-tilbage-i-falsk-artikel-om-investering
 - https://www.nationaltradingstandards.uk/uploads/AI%20Scam%20Watchlist.pdf
