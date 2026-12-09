@@ -29,18 +29,10 @@ As written here by Tjekdet, B.T. claimed that Thomsen had resigned because he wa
 As long as AI remains easily accessible and unregulated, this will continue to be a problem; therefore, if the European governments want to solve AI scams at the root, greater regulation of AI, its use, and its capabilities would be most beneficial. However, reviving such a feat would be arduous and would spark debate; other measures might be taken to solve this problem. For one, most of these false AI impersonations seem to appear on Instagram and Facebook, both of which are owned by Meta. If it became harder for AI scammers to spread misinformation, AI impersonation would not be as widespread. Another solution would be to build digital infrastructure that makes it easier to identify legitimate websites from counterfeits. If the government created some unique verification that could only be used by government-verified websites, websites verified as being driven and operated by human journalists, not AI, it would make it easier to differentiate between real and fake. In Thomsen's case specifically, if it were easier to verify, on a separate government website, who the directors of which banks/companies are, it would be easier to verify or debunk who works where and what position they currently hold.</p>  
 
 
-<ul >
-<li style="font-size:29px";>
 
-  
-
-</li>
-</ul>
-
-  
 
 
 ## References: 
-
-
-</html>
+-[ https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud](https://www.nationalbanken.dk/da/om-os/falske-annoncer-i-omloeb)
+- https://www.tjekdet.dk/fup-og-spam/direktoer-nationalbanken-traeder-tilbage-i-falsk-artikel-om-investering
+- https://www.nationaltradingstandards.uk/uploads/AI%20Scam%20Watchlist.pdf
