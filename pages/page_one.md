@@ -40,11 +40,11 @@ The fact that open source is free is also a major reason for its popularity. It 
 As well as supporting the invisible backbone of many basic parts of the internet. 
 
 
-Sources: 
+## References: 
 
-[links]https://medium.com/@jbp_5214/open-source-software-advantages-and-disadvantages-72ccbce943b
+- [links]https://medium.com/@jbp_5214/open-source-software-advantages-and-disadvantages-72ccbce943b
 
-[links]https://allthingsopen.org/articles/12-everyday-technologies-powered-by-linux 
+- [links]https://allthingsopen.org/articles/12-everyday-technologies-powered-by-linux 
 
 </body>
 </html>
